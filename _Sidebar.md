@@ -1,4 +1,4 @@
 ## [[はじめに]]
-## [[Product Advertising API (Amazon)]]
-## [[Google Maps API (Google)]]
+## [[YouTube IFrame Player API]]
+## [[YouTube Data API]]
 ## [[さいごに]]
