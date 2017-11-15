@@ -86,7 +86,7 @@ development:
 ...
 ```
 
-# YouTubeDataApi
+# class YouTubeDataApi
 API通信をするクラスとして、lib/utils配下にyoutube_data_api.rbを作成する。
 
 ```
