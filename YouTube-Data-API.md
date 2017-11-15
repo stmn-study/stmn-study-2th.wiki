@@ -66,6 +66,11 @@ Web APIを使用することで、他のサービスの機能を自分のサー�
 動画を検索するためにYouTube Data Apiを用います。通常のYoutubeと同様にして、キーワードを用いて検索を実施し、Youtubeで該当する条件をJSON形式で返却してくれるAPIです。
 
 # API_KEY取得方法
+APIを使用するための鍵を取得します。API_KEYを誰でもアクセス出来る場所に置いておくと、第三者が悪用した場合勝手にAPIリクエストが送信されてしまうため、　注意してください。（無料アカウントであれば
+、APIリクエスト制限掛かるので、過度に注意する必要ないですが)
+
+下記を参考にして、進めてください。
+https://developers.google.com/youtube/v3/getting-started?hl=ja
 
 # API_KEY設定方法
 config/secrets.ymlファイルに取得したAPIキーを下記のように設定します。
