@@ -94,7 +94,7 @@ require 'rubygems'
 require 'google/api_client'
 require 'trollop'
 
-class YoutubeDataApi
+class YoutubeDataAPI
 ...
 end
 ```
