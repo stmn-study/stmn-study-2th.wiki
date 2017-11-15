@@ -70,6 +70,7 @@ APIを使用するための鍵を取得します。API_KEYを誰でもアクセ�
 、APIリクエスト制限掛かるので、過度に注意する必要ないですが)
 
 下記を参考にして、進めてください。
+
 https://developers.google.com/youtube/v3/getting-started?hl=ja
 
 # API_KEY設定方法
@@ -83,4 +84,17 @@ shared:
 development:
   secret_key_base: [API_KEY]
 ...
+```
+
+# YouTubeDataApi
+API通信をするクラスとして、lib/utils配下にyoutube_data_api.rbを作成する。
+
+```
+require 'rubygems'
+require 'google/api_client'
+require 'trollop'
+
+class YoutubeDataApi
+...
+end
 ```
