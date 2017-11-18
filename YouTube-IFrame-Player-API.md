@@ -5,3 +5,5 @@ IFrame Player API を使うと、YouTube 動画プレーヤーをウェブサイ
 
 上記の音声再生部分を利用して、音声のみ流れるようにします。
 
+# 完成イメージ
+![](https://user-images.githubusercontent.com/10794217/32976691-e934e4e2-cc5f-11e7-9c3c-cbd2767216ea.png)
