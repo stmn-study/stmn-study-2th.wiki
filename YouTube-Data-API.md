@@ -98,3 +98,5 @@ class YoutubeDataAPI
 ...
 end
 ```
+# 完成イメージ
+![](https://user-images.githubusercontent.com/10794217/32976701-1f964fee-cc60-11e7-81a0-39e39d6c82e2.png)
