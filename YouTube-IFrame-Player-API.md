@@ -3,7 +3,19 @@ IFrame Player API を使うと、YouTube 動画プレーヤーをウェブサイ
 
 ![](https://i.pinimg.com/originals/da/1e/54/da1e549c5051becea9a9df4fec901dfa.png)
 
-上記の音声再生部分を利用して、音声のみ流れるようにします。
+# IFrame playerの組み込み方
+IFrameのPlayer組み込み方は、以下のようになる。
+
+```
+<iframe class="youtube_video" id="popup-YouTube-player" width="854" height="480" src="https://www.YouTube.com/embed/5pkBqmX2ymc?enablejsapi=1" frameborder="0" allowfullscreen></iframe>
+```
+
+リクエストURLは、以下のようになる。
+```
+https://www.YouTube.com/embed/5pkBqmX2ymc?enablejsapi=1
+```
+
+上記をHTML内に埋め込めば、あら。簡単。できあがり！
 
 # 完成イメージ
 ![](https://user-images.githubusercontent.com/10794217/32976691-e934e4e2-cc5f-11e7-9c3c-cbd2767216ea.png)
