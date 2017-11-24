@@ -20,7 +20,7 @@ $ brew install ruby-build
 ```
 $ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile  # パスを通す
 $ echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi' >> ~/.bash_profile  # rbenvコマンドが存在すればrbenv init -  を実行する
-$ source ~/.bash_profile  
+$ source ~/.bash_profile    # 変更が反映される
 ```
 
 [パスを通すとは？](https://qiita.com/Naggi-Goishi/items/2c49ea50602ea80bf015)
