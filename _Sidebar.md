@@ -1,5 +1,5 @@
 ## [[はじめに]]
-## [[開発環境構築]]
+## [[開発環境構築(Mac編)]]
 ## [[大枠の流れ]]
 ## [[YouTube Data API]]
 ## [[YouTube IFrame Player API]]
