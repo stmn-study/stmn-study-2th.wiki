@@ -35,6 +35,9 @@ $ ruby -v          # 2.3.1となっていればOK
 ```
 $ gem install bundler
 ```
+> RubyGemsは、Ruby言語用のパッケージ管理システムであり、Rubyのプログラムと（"gem" と呼ばれる）ライブラリの配布用標準フォーマットを提供している。
+> gemを容易に管理でき、gemを配布するサーバの機能も持つ。
+> Wikipedia : RubyGems
 
 #### bundlerとは？
 プロジェクト内で使うGemのパッケージ管理ツール。
