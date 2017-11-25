@@ -98,5 +98,12 @@ class YoutubeDataAPI
 ...
 end
 ```
+
+# config設定
+config配下のapplication.rbのclass内に下記を記述。
+```
+config.autoload_paths += %W(#{config.root}/lib/utils)
+```
+
 # 完成イメージ
 ![](https://user-images.githubusercontent.com/10794217/32976804-87efa048-cc62-11e7-9881-b90b732c9e88.png)
