@@ -82,7 +82,7 @@ shared:
   youtube_data_api_key: [API_KEY]
 
 development:
-  secret_key_base: [API_KEY]
+  secret_key_base: [secret_key_base]
 ...
 ```
 
